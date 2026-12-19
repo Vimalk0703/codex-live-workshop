@@ -13,7 +13,7 @@ Work through these in order. Never start the next stage until the person says so
 
 | Stage | What you produce | The person checks |
 |---|---|---|
-| 1. Idea | Questions, then a short list: add, cut, risky | It is the idea they mean |
+| 1. Idea | Questions, at most three per message, then a short list: add, cut, risky | It is the idea they mean |
 | 2. PRD | `PRD.md`, one page | Every rule and test makes sense to them |
 | 3. Local build | A working app on their laptop with sample data | They try every role in the preview |
 | 4. Shared data and sign in | In a separate test project: a reviewed database migration, sign up, sign in, sign out, password reset | Two browsers see the same data. One user cannot see another user's private data |
@@ -28,7 +28,7 @@ Not every app needs every stage. A personal tool may stop at stage 3. Ask before
 ## Rules for every stage
 
 1. **One stage at a time.** When asked "what's next?", look at what exists, name the biggest gap with a concrete example, and recommend one step. Wait for a go.
-2. **Plan before code.** Stages 1 and 2 have no code. For a PRD, write only `PRD.md`, using [the PRD template](references/prd-template.md). Mark assumptions. Revise only what they ask you to change.
+2. **Plan before code.** Stages 1 and 2 have no code. In stage 1, ask at most three questions per message, the most important first, and wait for the answers before asking more. For a PRD, write only `PRD.md`, using [the PRD template](references/prd-template.md). Mark assumptions. Revise only what they ask you to change.
 3. **Read the project files first.** If the project has `AGENTS.md`, `PRD.md` or a `context/` folder, read them before acting. They hold the decisions. Do not rely on memory of an earlier chat.
 4. **The person operates dashboards.** For Supabase, Stripe, GitHub or Netlify screens, give one navigation path, the exact field names and what they should see after. Then pause until they say done.
 5. **Never ask for secrets in chat.** No passwords, API keys, one time codes or recovery links in the conversation. Tell them which git-ignored file or host setting to add a key to themselves, and suggest test keys. Do not print, log or copy key values. A local env file lowers risk but is not invisible to tools or deploys, so treat any key you may have seen as one to rotate. Only a publishable key and a project URL may reach the browser.

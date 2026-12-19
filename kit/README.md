@@ -52,7 +52,7 @@ Stuck on hidden folders? Ask the agent: "Create .agents/skills in this project a
 - **Codex desktop app:** type `$` in the message box and pick `idea-to-live-app` (it may also appear in the `/` list). **Codex CLI or IDE extension:** run `/skills` or type `$`. Then add your idea after it.
 - **Claude Code:** type `/idea-to-live-app` followed by your idea.
 
-If the skill does not show up, restart the app once. New skills are usually picked up on their own. Running the skills has not been tested yet in Codex or in Claude Code, so the steps describe what should happen. If your app behaves differently, follow the official pages: [Codex skills](https://learn.chatgpt.com/docs/build-skills), [Claude Code skills](https://code.claude.com/docs/en/skills).
+If the skill does not show up, restart the app once. New skills are usually picked up on their own. Both skills, in the versions in this kit, were run on sample inputs in the Codex and the Claude Code command line tools (`$name` and `/name`) and behaved as described. Not yet tested: the Codex desktop app. If your app behaves differently, follow the official pages: [Codex skills](https://learn.chatgpt.com/docs/build-skills), [Claude Code skills](https://code.claude.com/docs/en/skills).
 
 ### Step 5. Talk to it like this
 

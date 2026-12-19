@@ -71,6 +71,6 @@ Everything below the frontmatter is the instructions, one rule per line.
 5. Check: `notes-recap.md` exists and `notes.txt` is unchanged; the decision cites L1; "Draft the agenda" is Ravi, Thursday, L2; "Send the invite" has owner **Unknown** (L3). A name there means the skill invented it.
 6. Test a second, different input: add "L4. Priya attended the meeting." Attending does not make Priya the owner. If the agent says she is, add a rule and test again. (`practice/second.txt` is a ready-made second input.)
 
-Running these skills has not been tested yet in Codex or in Claude Code. The checks above describe what should happen. If your app behaves differently, follow the official pages.
+meeting-recap was run on these sample notes in both the Codex and the Claude Code command line tools and gave the expected results. Not yet tested: the Codex desktop app. The checks above describe what should happen. If your app behaves differently, follow the official pages.
 
 Official pages: [Codex skills](https://learn.chatgpt.com/docs/build-skills) · [Claude Code skills](https://code.claude.com/docs/en/skills)
