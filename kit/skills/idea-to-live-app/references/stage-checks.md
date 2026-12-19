@@ -3,7 +3,7 @@
 A stage is done only when every line that applies is true and the person has seen it. Lines marked **if** apply only when the app has that feature. Skip the others and say why.
 
 ## 1. Idea
-- You asked questions before suggesting anything.
+- You asked questions before suggesting anything, at most three per message.
 - You listed what to add, what to cut from the first version, and what is risky.
 
 ## 2. PRD
