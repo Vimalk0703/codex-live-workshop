@@ -1,0 +1,18 @@
+# Live integrations
+
+Use only the requested section. Use your own new practice resources. Never reuse an existing project because its name looks familiar.
+
+## Supabase
+Explain why two browsers need shared data. Guide me through New project in my own Supabase account, review cost and region, set a unique database password privately and wait for readiness. If blocked, retain local mode. Compare the new reference with Connect and the project URL. Capture ref, URL and publishable key privately. Use server secrets only when essential. Show a reviewable migration before applying to the selected project.
+Model cities, sports, profiles linked to Auth, venues with owner ID, courts, availability, bookings, payments and image paths. Seed the ten centres repeatably, preserving owner edits. Assign fixtures only to a verified demo owner, never the first person who signs up. Use row-level security and least privileges from creation. Public reads cover listings and safe availability only. Players read their bookings. Owners manage only their venues and see only relevant bookings. Scope file writes to the owning venue and validate file type and size. Enforce non-overlap for pending and confirmed bookings in PostgreSQL using a court/time exclusion constraint or unique court plus hour for fixed aligned hours. Reserve atomically. Index court/time and player/owner lookups.
+
+## Email and password only
+Use Supabase Auth and SSR cookies. Support sign-up, confirmation when enabled, sign-in, wrong credentials, logout, session refresh and protected routes. No Google OAuth. Keep OTP out of the primary flow. Never store credentials in profiles. Verify identity server-side and derive ownership from trusted records.
+Forgot password sends a recovery link via resetPasswordForEmail. Give the same response for unknown addresses. Allow only exact localhost and new Netlify callback URLs. Exchange the recovery code for a session, call updateUser with the new password, sign out and verify re-login. Offer retry for expired links. Test with an authorised inbox off screen. Default email delivery is team-only and rate limited. Before audience sign-ups verify custom SMTP, sender, quotas and a non-team inbox. Otherwise use demo accounts and allow public browsing only.
+
+## GitHub and Netlify
+On request run build and check staged files, create a fresh private repository in my own GitHub account and push only the workshop files. Import only that repo as a new Netlify project. Verify the team and site ID. Use Next.js runtime support with server routes, never static export for checkout. Set variables only on this site. Record the actual HTTPS origin. Configure Supabase Site URL and recovery redirects, then redeploy after variable changes. Verify in a signed-out browser. Do not send a link to anyone automatically.
+
+## Stripe
+Guide me to create a dedicated sandbox in my own Stripe account. Confirm sandbox identity separately from parent ID. Never use a live key or the default CLI profile. Use hosted Checkout in INR, cards only. Hold the slot before redirect, compute price on the server, bind the session to booking and player, and use idempotency. Restrict return URLs to the verified app origin.
+Register only the workshop webhook on the new Netlify URL. Keep the endpoint signing secret server-side, separate from any local forwarding secret. Verify signature over raw body, sandbox mode, payment status, session ID, currency, amount and booking. Confirm once transactionally. A redirect alone never marks paid. On cancellation expire the session server-side and verify expiry before releasing. Reconcile abandoned sessions. Refresh both views after confirmation. Label fallback simulations and exclude them from paid revenue.

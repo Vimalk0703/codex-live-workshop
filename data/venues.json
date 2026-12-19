@@ -1,0 +1,479 @@
+[
+  {
+    "id": "v001",
+    "name": "Rally Yard",
+    "city": "Chennai",
+    "area": "Velachery",
+    "opensIST": "05:00",
+    "closesIST": "21:00",
+    "rating": 4.7,
+    "amenities": [
+      "Coaching",
+      "Parking"
+    ],
+    "courts": [
+      {
+        "id": "v001-c1",
+        "sport": "Pickleball",
+        "setting": "Outdoor",
+        "weekdayPaise": 60000,
+        "weekendPaise": 60000,
+        "blockedHoursIST": [
+          10
+        ],
+        "image": "/venue-images/pickleball.svg"
+      },
+      {
+        "id": "v001-c2",
+        "sport": "Badminton",
+        "setting": "Indoor",
+        "weekdayPaise": 55000,
+        "weekendPaise": 65000,
+        "blockedHoursIST": [
+          10
+        ],
+        "image": "/venue-images/badminton.svg"
+      },
+      {
+        "id": "v001-c3",
+        "sport": "Squash",
+        "setting": "Indoor",
+        "weekdayPaise": 55000,
+        "weekendPaise": 65000,
+        "blockedHoursIST": [
+          10
+        ],
+        "image": "/venue-images/squash.svg"
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": "v002",
+    "name": "Shuttle Yard",
+    "city": "Coimbatore",
+    "area": "Peelamedu",
+    "opensIST": "06:00",
+    "closesIST": "22:00",
+    "rating": 4.9,
+    "amenities": [
+      "Showers",
+      "Coaching",
+      "Lockers"
+    ],
+    "courts": [
+      {
+        "id": "v002-c1",
+        "sport": "Badminton",
+        "setting": "Indoor",
+        "weekdayPaise": 50000,
+        "weekendPaise": 60000,
+        "blockedHoursIST": [
+          11
+        ],
+        "image": "/venue-images/badminton.svg"
+      },
+      {
+        "id": "v002-c2",
+        "sport": "Badminton",
+        "setting": "Indoor",
+        "weekdayPaise": 35000,
+        "weekendPaise": 45000,
+        "blockedHoursIST": [
+          11
+        ],
+        "image": "/venue-images/badminton.svg"
+      },
+      {
+        "id": "v002-c3",
+        "sport": "Badminton",
+        "setting": "Indoor",
+        "weekdayPaise": 45000,
+        "weekendPaise": 55000,
+        "blockedHoursIST": [
+          11
+        ],
+        "image": "/venue-images/badminton.svg"
+      },
+      {
+        "id": "v002-c4",
+        "sport": "Badminton",
+        "setting": "Indoor",
+        "weekdayPaise": 40000,
+        "weekendPaise": 50000,
+        "blockedHoursIST": [
+          11
+        ],
+        "image": "/venue-images/badminton.svg"
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": "v003",
+    "name": "Copper Yard",
+    "city": "Madurai",
+    "area": "Anna Nagar",
+    "opensIST": "07:00",
+    "closesIST": "23:00",
+    "rating": 4.1,
+    "amenities": [
+      "Showers",
+      "Drinking water",
+      "Equipment rental",
+      "Lockers"
+    ],
+    "courts": [
+      {
+        "id": "v003-c1",
+        "sport": "Squash",
+        "setting": "Indoor",
+        "weekdayPaise": 75000,
+        "weekendPaise": 85000,
+        "blockedHoursIST": [
+          12
+        ],
+        "image": "/venue-images/squash.svg"
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": "v004",
+    "name": "Mango Yard",
+    "city": "Tiruchirappalli",
+    "area": "Thillai Nagar",
+    "opensIST": "08:00",
+    "closesIST": "21:00",
+    "rating": 4.7,
+    "amenities": [
+      "Showers",
+      "Parking",
+      "Lockers",
+      "Coaching",
+      "Equipment rental"
+    ],
+    "courts": [
+      {
+        "id": "v004-c1",
+        "sport": "Tennis",
+        "setting": "Outdoor",
+        "weekdayPaise": 80000,
+        "weekendPaise": 90000,
+        "blockedHoursIST": [
+          13
+        ],
+        "image": "/venue-images/tennis.svg"
+      },
+      {
+        "id": "v004-c2",
+        "sport": "Football Turf",
+        "setting": "Outdoor",
+        "weekdayPaise": 110000,
+        "weekendPaise": 120000,
+        "blockedHoursIST": [
+          13
+        ],
+        "image": "/venue-images/football-turf.svg"
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": "v005",
+    "name": "Floodlight Yard",
+    "city": "Salem",
+    "area": "Fairlands",
+    "opensIST": "05:00",
+    "closesIST": "22:00",
+    "rating": 4.2,
+    "amenities": [
+      "Equipment rental",
+      "Parking",
+      "Coaching",
+      "Lockers",
+      "Drinking water",
+      "Showers"
+    ],
+    "courts": [
+      {
+        "id": "v005-c1",
+        "sport": "Football Turf",
+        "setting": "Outdoor",
+        "weekdayPaise": 110000,
+        "weekendPaise": 120000,
+        "blockedHoursIST": [
+          14
+        ],
+        "image": "/venue-images/football-turf.svg"
+      },
+      {
+        "id": "v005-c2",
+        "sport": "Football Turf",
+        "setting": "Outdoor",
+        "weekdayPaise": 130000,
+        "weekendPaise": 140000,
+        "blockedHoursIST": [
+          14
+        ],
+        "image": "/venue-images/football-turf.svg"
+      },
+      {
+        "id": "v005-c3",
+        "sport": "Football Turf",
+        "setting": "Outdoor",
+        "weekdayPaise": 125000,
+        "weekendPaise": 135000,
+        "blockedHoursIST": [
+          14
+        ],
+        "image": "/venue-images/football-turf.svg"
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": "v006",
+    "name": "Willow Yard",
+    "city": "Tiruppur",
+    "area": "Avinashi Road",
+    "opensIST": "06:00",
+    "closesIST": "23:00",
+    "rating": 4.8,
+    "amenities": [
+      "Drinking water",
+      "Showers"
+    ],
+    "courts": [
+      {
+        "id": "v006-c1",
+        "sport": "Cricket Turf",
+        "setting": "Outdoor",
+        "weekdayPaise": 115000,
+        "weekendPaise": 125000,
+        "blockedHoursIST": [
+          15
+        ],
+        "image": "/venue-images/cricket-turf.svg"
+      },
+      {
+        "id": "v006-c2",
+        "sport": "Cricket Turf",
+        "setting": "Outdoor",
+        "weekdayPaise": 120000,
+        "weekendPaise": 130000,
+        "blockedHoursIST": [
+          15
+        ],
+        "image": "/venue-images/cricket-turf.svg"
+      },
+      {
+        "id": "v006-c3",
+        "sport": "Cricket Turf",
+        "setting": "Outdoor",
+        "weekdayPaise": 110000,
+        "weekendPaise": 120000,
+        "blockedHoursIST": [
+          15
+        ],
+        "image": "/venue-images/cricket-turf.svg"
+      },
+      {
+        "id": "v006-c4",
+        "sport": "Cricket Turf",
+        "setting": "Outdoor",
+        "weekdayPaise": 125000,
+        "weekendPaise": 135000,
+        "blockedHoursIST": [
+          15
+        ],
+        "image": "/venue-images/cricket-turf.svg"
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": "v007",
+    "name": "Emerald Yard",
+    "city": "Erode",
+    "area": "Perundurai Road",
+    "opensIST": "07:00",
+    "closesIST": "21:00",
+    "rating": 4.9,
+    "amenities": [
+      "Lockers",
+      "Drinking water",
+      "Equipment rental"
+    ],
+    "courts": [
+      {
+        "id": "v007-c1",
+        "sport": "Pickleball",
+        "setting": "Outdoor",
+        "weekdayPaise": 65000,
+        "weekendPaise": 75000,
+        "blockedHoursIST": [
+          10
+        ],
+        "image": "/venue-images/pickleball.svg"
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": "v008",
+    "name": "Bluebird Yard",
+    "city": "Vellore",
+    "area": "Katpadi",
+    "opensIST": "08:00",
+    "closesIST": "22:00",
+    "rating": 4.5,
+    "amenities": [
+      "Parking",
+      "Lockers",
+      "Drinking water",
+      "Equipment rental"
+    ],
+    "courts": [
+      {
+        "id": "v008-c1",
+        "sport": "Badminton",
+        "setting": "Indoor",
+        "weekdayPaise": 60000,
+        "weekendPaise": 70000,
+        "blockedHoursIST": [
+          11
+        ],
+        "image": "/venue-images/badminton.svg"
+      },
+      {
+        "id": "v008-c2",
+        "sport": "Badminton",
+        "setting": "Indoor",
+        "weekdayPaise": 50000,
+        "weekendPaise": 60000,
+        "blockedHoursIST": [
+          11
+        ],
+        "image": "/venue-images/badminton.svg"
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": "v009",
+    "name": "Harbour Yard",
+    "city": "Tirunelveli",
+    "area": "Palayamkottai",
+    "opensIST": "05:00",
+    "closesIST": "23:00",
+    "rating": 4.4,
+    "amenities": [
+      "Coaching",
+      "Drinking water",
+      "Parking",
+      "Lockers",
+      "Showers"
+    ],
+    "courts": [
+      {
+        "id": "v009-c1",
+        "sport": "Squash",
+        "setting": "Indoor",
+        "weekdayPaise": 60000,
+        "weekendPaise": 70000,
+        "blockedHoursIST": [
+          12
+        ],
+        "image": "/venue-images/squash.svg"
+      },
+      {
+        "id": "v009-c2",
+        "sport": "Squash",
+        "setting": "Indoor",
+        "weekdayPaise": 60000,
+        "weekendPaise": 70000,
+        "blockedHoursIST": [
+          12
+        ],
+        "image": "/venue-images/squash.svg"
+      },
+      {
+        "id": "v009-c3",
+        "sport": "Squash",
+        "setting": "Indoor",
+        "weekdayPaise": 80000,
+        "weekendPaise": 90000,
+        "blockedHoursIST": [
+          12
+        ],
+        "image": "/venue-images/squash.svg"
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": "v010",
+    "name": "Coral Yard",
+    "city": "Thoothukudi",
+    "area": "Millerpuram",
+    "opensIST": "06:00",
+    "closesIST": "21:00",
+    "rating": 4.7,
+    "amenities": [
+      "Drinking water",
+      "Showers",
+      "Equipment rental",
+      "Coaching",
+      "Parking",
+      "Lockers"
+    ],
+    "courts": [
+      {
+        "id": "v010-c1",
+        "sport": "Tennis",
+        "setting": "Outdoor",
+        "weekdayPaise": 70000,
+        "weekendPaise": 80000,
+        "blockedHoursIST": [
+          13
+        ],
+        "image": "/venue-images/tennis.svg"
+      },
+      {
+        "id": "v010-c2",
+        "sport": "Football Turf",
+        "setting": "Outdoor",
+        "weekdayPaise": 110000,
+        "weekendPaise": 120000,
+        "blockedHoursIST": [
+          13
+        ],
+        "image": "/venue-images/football-turf.svg"
+      },
+      {
+        "id": "v010-c3",
+        "sport": "Cricket Turf",
+        "setting": "Outdoor",
+        "weekdayPaise": 115000,
+        "weekendPaise": 125000,
+        "blockedHoursIST": [
+          13
+        ],
+        "image": "/venue-images/cricket-turf.svg"
+      },
+      {
+        "id": "v010-c4",
+        "sport": "Pickleball",
+        "setting": "Indoor",
+        "weekdayPaise": 60000,
+        "weekendPaise": 70000,
+        "blockedHoursIST": [
+          13
+        ],
+        "image": "/venue-images/pickleball.svg"
+      }
+    ],
+    "fictional": true
+  }
+]

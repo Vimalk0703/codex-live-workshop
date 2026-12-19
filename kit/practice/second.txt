@@ -1,0 +1,5 @@
+L1. Decision: Keep the library open on Saturday.
+L2. Priya attended the meeting.
+L3. Send the invite by Friday.
+L4. Arun will reserve the projector.
+L5. The team discussed a livestream but made no decision.

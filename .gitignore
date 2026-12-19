@@ -1,0 +1,13 @@
+.env*
+!.env.example
+.vercel/
+.next/
+node_modules/
+supabase/.temp/
+supabase/.branches/
+*.log
+.DS_Store
+*.tsbuildinfo
+.private/
+
+.netlify/

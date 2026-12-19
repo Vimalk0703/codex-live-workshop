@@ -1,0 +1,4 @@
+interface:
+  display_name: "Idea to Live App"
+  short_description: "Build an app idea into a tested, deployed app, one stage at a time"
+  default_prompt: "Use $idea-to-live-app. Here is my app idea. Ask me questions first and do not write code yet."

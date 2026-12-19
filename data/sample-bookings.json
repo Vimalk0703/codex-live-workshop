@@ -1,0 +1,56 @@
+[
+  {
+    "reference": "DEMO-1",
+    "courtId": "v001-c1",
+    "dayOffset": 1,
+    "hourIST": 16,
+    "playerAlias": "Demo Player 1",
+    "status": "confirmed",
+    "simulated": true
+  },
+  {
+    "reference": "DEMO-2",
+    "courtId": "v002-c1",
+    "dayOffset": 1,
+    "hourIST": 17,
+    "playerAlias": "Demo Player 2",
+    "status": "confirmed",
+    "simulated": true
+  },
+  {
+    "reference": "DEMO-3",
+    "courtId": "v003-c1",
+    "dayOffset": 1,
+    "hourIST": 16,
+    "playerAlias": "Demo Player 3",
+    "status": "confirmed",
+    "simulated": true
+  },
+  {
+    "reference": "DEMO-4",
+    "courtId": "v004-c1",
+    "dayOffset": 1,
+    "hourIST": 17,
+    "playerAlias": "Demo Player 4",
+    "status": "confirmed",
+    "simulated": true
+  },
+  {
+    "reference": "DEMO-5",
+    "courtId": "v005-c1",
+    "dayOffset": 1,
+    "hourIST": 16,
+    "playerAlias": "Demo Player 5",
+    "status": "confirmed",
+    "simulated": true
+  },
+  {
+    "reference": "DEMO-6",
+    "courtId": "v006-c1",
+    "dayOffset": 1,
+    "hourIST": 17,
+    "playerAlias": "Demo Player 6",
+    "status": "confirmed",
+    "simulated": true
+  }
+]
